@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Zahid *@Developer-Zahid*
+# 👋 Hi, I'm Zahid Hasan Munna
 
 ### Front-End Web Designer & Developer · Webflow Specialist
 
